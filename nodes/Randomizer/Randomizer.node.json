@@ -2,7 +2,7 @@
 	"node": "n8n-nodes-substack-new.randomizer",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
-	"categories": ["Scheduling", "Developer Tools"],
+	"categories": ["Development", "Utility"],
 	"resources": {
 		"primaryDocumentation": [
 			{

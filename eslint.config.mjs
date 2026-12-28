@@ -44,4 +44,11 @@ export default [
 			'n8n-nodes-base/node-filename-against-convention': 'off',
 		},
 	},
+	{
+		// `passThroughPercent` is a 0-100 value picker, not a list of operations.
+		files: ['nodes/RandomGate/RandomGate.node.ts'],
+		rules: {
+			'@n8n/community-nodes/resource-operation-pattern': 'off',
+		},
+	},
 ];

@@ -2,7 +2,7 @@
 	"node": "n8n-nodes-substack-new.randomGate",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
-	"categories": ["Developer Tools"],
+	"categories": ["Development"],
 	"resources": {
 		"primaryDocumentation": [
 			{
